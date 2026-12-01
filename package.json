@@ -73,8 +73,8 @@
     "tinymce": "5.10.7"
   },
   "peerDependencies": {
-    "@openedx/frontend-base": "^1.0.1 || 0.0.0-dev",
-    "@openedx/paragon": "^23.20.0 || 0.0.0-dev",
+    "@openedx/frontend-base": "^2.0.0-alpha.21 || 0.0.0-dev",
+    "@openedx/paragon": "^23.23.0 || 0.0.0-dev",
     "@tanstack/react-query": "^5.81.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
